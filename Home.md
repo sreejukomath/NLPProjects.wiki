@@ -98,6 +98,16 @@ BernoulliNB
 
 NaiveBayes Classifier
 
+Random forest classifier
+
+Evaluation Matrix
+
+Confusion Matrix: True Positive, True Negative, False Positive, False Negative
+
+Precision / Recall
+
+ROC(Receiver Operator Characteristic graph) / AUC (Area Under the Curve graph)
+
 Word Embedding 
 
 OneHot vector
