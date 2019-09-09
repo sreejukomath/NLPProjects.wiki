@@ -86,9 +86,21 @@ Bias
 
 Sequential model
 
+SGD Classifier
+
+Logistic Regression 
+
+SVC Classifier
+
+MultinomialNB
+
+BernoulliNB
+
+NaiveBayes Classifier
+
 Word Embedding 
 
-One hot vector
+OneHot vector
 
 word2vec
 
