@@ -10,6 +10,8 @@ pyLDAvis
 
 MatplotLib
 
+Keras
+
 Tokenization
 
 Frequency of tokens
@@ -66,9 +68,9 @@ Hidden Layers
 
 Output Layers
 
-Loss function : categorical_crossentropy
+Loss function : categorical_crossentropy, softmax_cross_entropy_with_logits_v2
 
-Optimizer: adam
+Optimizer: adam, RMSPropOptimizer
 
 activation : softmax
 
@@ -76,13 +78,19 @@ Epoch
 
 Batch size
 
-Saving model
-
-Loading a model
-
 weights
 
 Bias
+
+Iteration
+
+Learning rate
+
+Accuracy : tf.reduce_mean
+
+Saving model
+
+Loading a model
 
 Sequential model
 
