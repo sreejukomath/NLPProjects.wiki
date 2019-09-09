@@ -34,10 +34,69 @@ RegEx Matcher
 
 bag-of-words
 
-Topic Modeling : LSI, HDP, LDA
+LSI Modeling
+
+HDP Modeling
+
+LDA Modeling
+
+GaussianNB
+
+SVM
+
+TF-IDF
+
+SVD
+
+Normalizer
 
 CoherenceModel
 
 Bar Graph
+
+LSTM
+
+Dense
+
+Dropout
+
+Input Layer
+
+Hidden Layers
+
+Output Layers
+
+Loss function : categorical_crossentropy
+
+Optimizer: adam
+
+activation : softmax
+
+Epoch
+
+Batch size
+
+Saving model
+
+Loading a model
+
+weights
+
+Bias
+
+Sequential model
+
+Word Embedding 
+
+One hot vector
+
+word2vec
+
+doc2vec
+
+para2vec
+
+char2Vec
+
 
 
