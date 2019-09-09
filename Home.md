@@ -1,10 +1,13 @@
 Topics
 
 NLTK
+
 Genism
+
 Spacy
 
 Tokenization
+
 Frequency of tokens
 
 UniGram
