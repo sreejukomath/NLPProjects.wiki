@@ -88,6 +88,14 @@ Learning rate
 
 Accuracy : tf.reduce_mean
 
+Striding
+
+Padding
+
+Max Pooling
+
+Back Propagation 
+
 Saving model
 
 Loading a model
@@ -107,6 +115,8 @@ BernoulliNB
 NaiveBayes Classifier
 
 Random forest classifier
+
+Linear Regression 
 
 Evaluation Matrix
 
