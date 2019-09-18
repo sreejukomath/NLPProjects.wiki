@@ -138,5 +138,13 @@ para2vec
 
 char2Vec
 
+Sentiment Analysis
+
+Predicting topics in a text
+
+Predicting next word in sentence
+
+Speaker identification 
+ 
 
 
