@@ -140,6 +140,10 @@ para2vec
 
 char2Vec
 
+CBOW
+
+skip gram
+
 Sentiment Analysis
 
 Predicting topics in a text
