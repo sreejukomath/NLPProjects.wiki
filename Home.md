@@ -58,6 +58,8 @@ Bar Graph
 
 LSTM
 
+BiLSTM
+
 Dense
 
 Dropout
